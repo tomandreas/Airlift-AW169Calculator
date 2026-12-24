@@ -1,7 +1,7 @@
 {
- "source": "https://aim-prod.avinor.no/no/OperationalHours/View/Index/85/ops_hrs.html",
- "revised": "AIRAC 26 NOV 2026",
- "fetched": "2026-12-23T08:48:28.586Z",
+ "source": "https://aim-prod.avinor.no/no/OperationalHours/View/Index/86/ops_hrs.html",
+ "revised": "AIRAC 24 DEC 2026",
+ "fetched": "2026-12-24T08:53:22.472Z",
  "fields": {
   "ENAL": {
    "name": "Ålesund/Vigra",
@@ -204,11 +204,11 @@
   "ENHF": {
    "name": "Hammerfest",
    "ats": {
-    "hr": "MON - FRI: 0505 - 2310 (0405 - 2210), SAT: 1150 - 1400 (1050 - 1300), SUN: 0935 - 2310 (0835 - 2210)",
+    "hr": "MON - FRI: 0505 - 2130 (0405 - 2030), SAT: 1150 - 1400 (1050 - 1300), SUN: 0935 - 2130 (0835 - 2030)",
     "rmk": "HOSP/SAR OUTSIDE HR OF OPS AVBL O/R VIA POLARIS ACC TEL (+47) 75 58 29 57"
    },
    "fuel": {
-    "hr": "MON - FRI: 0505 - 2310 (0405 - 2210), SAT: 1150 - 1400 (1050 - 1300), SUN: 0935 - 2310 (0835 - 2210)",
+    "hr": "MON - FRI: 0505 - 2130 (0405 - 2030), SAT: 1150 - 1400 (1050 - 1300), SUN: 0935 - 2130 (0835 - 2030)",
     "rmk": "AVBL on 40 MIN REQ via Polaris ACC"
    }
   },
@@ -263,7 +263,7 @@
     "rmk": ""
    },
    "fuel": {
-    "hr": "MON - TUE: 0415 - 1800 (0315 - 1700), WED - FRI: 0415 - 2000 (0315 - 1900), SAT: 0800 - 1100 (0700 - 1000) / 1700 - 1800 (1600 - 1700), SUN: 0900 - 1930 (0800 - 1830)",
+    "hr": "MON - FRI: 0400 - 1915 (0300 - 1815), SAT: 0800 - 1145 (0700 - 1045), SUN: 1000 - 1915 (0900 - 1815)",
     "rmk": "AVBL O/R Air BP Norway AS (+47) 905 22 091. 30 MIN response time. Not AVBL outside HR of OPS."
    }
   },
@@ -446,11 +446,11 @@
   "ENSD": {
    "name": "Sandane/Anda",
    "ats": {
-    "hr": "MON - FRI: 0440 - 2155 (0340 - 2055), SAT: 0640 - 1630 (0540 - 1530), SUN: 1030 - 1145 (0930 - 1045) / 1615 - 2155 (1515 - 2055)",
+    "hr": "MON - FRI: 0440 - 2150 (0340 - 2050), SAT: 0825 - 1520 (0725 - 1420), SUN: 1030 - 1145 (0930 - 1045) / 1615 - 2150 (1515 - 2050)",
     "rmk": ""
    },
    "fuel": {
-    "hr": "MON - FRI: 0440 - 2155 (0340 - 2055), SAT: 0640 - 1630 (0540 - 1530), SUN: 1030 - 1145 (0930 - 1045) / 1615 - 2155 (1515 - 2055)",
+    "hr": "MON - FRI: 0440 - 2150 (0340 - 2050), SAT: 0825 - 1520 (0725 - 1420), SUN: 1030 - 1145 (0930 - 1045) / 1615 - 2150 (1515 - 2050)",
     "rmk": ""
    }
   },
@@ -587,5 +587,5 @@
    }
   }
  },
- "changed": "2026-11-26T10:55:41.833Z"
+ "changed": "2026-12-24T08:53:22.472Z"
 }
