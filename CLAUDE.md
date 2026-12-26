@@ -56,4 +56,8 @@ Plugins and skills are managed by Claude under GM-022 (`CentralMemories\GENERAL_
 - Coastwise: user-supplied waypoints only; 35 % detour limit; both ON joins the routes with a flagged direct ADNUM to SUKAM link; no corridor-distance rule; switches not persisted; no draggable or editable route; no forecast-aware optimiser.
 
 ## To-do
-None queued.
+Queued by Tom 2026-12-26 ("not yet, add to to-do list"): corrections to `operations.html`. Not built. Values from the OpsTools handover section 6; item 1 confirmed by Tom ("550 is the lowest RVR").
+1. CAT I approach, lowest RVR: 500 m to 550 m (DH 200 ft unchanged).
+2. Maximum relative wind in the hoisting area: 55 kt to 45 kt (RFM limit).
+3. Police blind calls onshore, VHF2: 123.5 to 123.065.
+4. IFR onshore minima: remove the rows "RVR below 800 m" and "Visual contact approach". Keep "Approach with RVR below 800 m: autopilot-coupled only" under Prohibitions & Restrictions.
