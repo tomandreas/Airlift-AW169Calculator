@@ -9,7 +9,7 @@ AW169 tools site, deployed on Vercel at `aw169calculator.vercel.app`: `index.htm
 - **Never touch the ops-hours bot files** in a build: `data/ops_hours.json`, `scripts/update-ops-hours.mjs`, `.github/workflows/update-ops-hours.yml`.
 - `sun-moon.html` is a LOOME copy: LOOME changes are applied to all three copies (see `STATUS.md` ripple rules).
 - Archive copies go in `versions/<name>.vNN.html` and are listed in `versions.json`. Every page carries a discreet version label at the bottom (`ferry.html`: `v8 · 2026-11-14`) and `<meta name="page-version">`.
-- Tom commits, pushes and deploys himself.
+- Pushing follows the central rules (Tom, 2026-12-26): Claude commits and pushes when the session has push access; otherwise Tom gets one PowerShell block. A cloud session pushes to its own `claude/...` branch, and to `main` only when Tom allows it. A push to `main` deploys the live site.
 
 ## Versions
 - `ferry.html` **v8** (2026-11-14): coastwise routing. `versions/ferry.v7.html` is the revert point (forecast wind, no coastwise). v7 (2026-11-14): forecast wind; `versions/ferry.v6.html` is the revert point before that (518 bytes larger than the v6 originally logged). v1 to v5 archive copies are missing.
